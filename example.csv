@@ -1,0 +1,5 @@
+task,due_date,status,owner
+Review proposal,2027-01-08,Open,Example User
+Confirm kickoff,2027-01-02,Open,Example User
+Completed task,2027-01-01,Done,Example User
+Future task,2027-02-15,Open,Example User
